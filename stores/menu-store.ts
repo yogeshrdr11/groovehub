@@ -69,9 +69,8 @@ export const SUPER_MODULES: SuperModule[] = [
     icon: GitPullRequest,
     color: "text-violet-500",
     subModules: [
-      { id: "my-requests", name: "My Requests", icon: GitPullRequest },
+      { id: "staff-360", name: "Staff 360", icon: LayoutDashboard },
       { id: "approval-inbox", name: "Approval Inbox", icon: Inbox },
-      { id: "self-service", name: "Employee Self-Service", icon: LayoutDashboard },
     ],
   },
 ]
@@ -89,7 +88,7 @@ interface MenuState {
 export const useMenuStore = create<MenuState>()(
   persist(
     (set, get) => ({
-      pinnedModuleIds: ["campaigns", "leads", "students", "staff-directory", "hiring-drive", "applicant-pool", "my-requests"],
+      pinnedModuleIds: ["campaigns", "leads", "students", "staff-directory", "hiring-drive", "applicant-pool", "staff-360"],
       megaMenuOpen: false,
       searchQuery: "",
       togglePin: (moduleId: string) => {
